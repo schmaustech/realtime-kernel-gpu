@@ -15,7 +15,7 @@ The environment this was tested on was the following:
 
 ## Workflow
 
-The first step to trying this test was to create a MachineConfig that will install the realtime kernel on our workers.  We can use the following yaml file to achieve that.
+The first step was to create a MachineConfig that will install the realtime kernel on our workers.  We can use the following yaml file to achieve that.
 
 ~~~bash
 $ cat <<EOF > machineconfig-realtime-kernel.yaml
