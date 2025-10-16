@@ -2,7 +2,7 @@ Welcome to the NVIDIA GPU Drivers Kernel-RT.
 
 **Goal**: The goal of this document is to provide a proof of concept to see if the NVIDIA GPU Operator will compile and run the NVIDIA gpu drivers when a realtime kernel is running on the OpenShift worker nodes.
 
-**Disclaimer**:  This document does not indicate that this configuration is support by Red Hat or NVIDIA but rather demonstrates the technological possibility of running the drivers in a kernel-rt envionment.
+**Disclaimer**:  This document does not indicate that this configuration is support by Red Hat or NVIDIA but rather demonstrates the technological possibility of running the drivers in a kernel-rt environment.
 
 ## Environment
 
